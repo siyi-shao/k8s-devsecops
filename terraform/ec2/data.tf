@@ -1,7 +1,7 @@
 data "terraform_remote_state" "vpc" {
   backend = "s3"
   config = {
-    bucket = "k8s-devsecops-tfstate-bucket"
+    bucket = "k8s-devsecops-tfstate-bucket-siyi"
     key    = "vpc/terraform.tfstate"
     region = "eu-west-1"
   }

@@ -25,7 +25,7 @@ variable "cluster_name" {
 variable "master_instance_type" {
   description = "Master node instance type"
   type        = string
-  default     = "t3.small"
+  default     = "t3.medium"
 }
 
 variable "worker_instance_type" {
